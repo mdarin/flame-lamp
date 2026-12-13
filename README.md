@@ -50,8 +50,10 @@
 
 ## Схемы
 
-![SCHEME](https://github.com/AlexGyver/gyverlight/blob/master/schemes/scheme.jpg)
-![SCHEME](https://github.com/AlexGyver/gyverlight/blob/master/schemes/scheme2.jpg)
+![SCHEME](scheme.jpg)
+![SCHEME](scheme2.jpg)
+![SCHEME](scheme3.jpg)
+![SCHEME](ws8-1.webp)
 
 <a id="chapter-3"></a>
 
